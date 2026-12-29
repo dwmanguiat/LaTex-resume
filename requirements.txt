@@ -1,2 +1,0 @@
-pylatex
-jinja2
